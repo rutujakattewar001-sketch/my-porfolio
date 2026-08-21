@@ -44,9 +44,9 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 1 }}
-            className="max-w-xl text-lg text-slate-400 mx-auto"
+            className="max-w-2xl text-lg text-slate-400 mx-auto leading-relaxed"
           >
-            I have completed my MBA from Zeal College, Pune, with a specialization in Marketing and Business Development.
+            I am a passionate Digital Marketer with an MBA in Marketing and Business Development from Zeal College, Pune. I specialize in crafting data-driven SEO strategies, executing high-converting social media campaigns, and building automated funnels that drive real business growth. My goal is to help brands connect with their audiences in meaningful and measurable ways.
           </motion.p>
           
           <motion.div
